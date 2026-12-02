@@ -23,7 +23,7 @@
   "foundingDate": "1983",
   "image": "https://awardsusa.org/img/mountain-glass-awards-2.jpg",
   "address": {"@type": "PostalAddress", "addressLocality": "Lakewood", "addressRegion": "CO", "addressCountry": "US"},
-  "areaServed": ["Lakewood, CO", "Denver, CO", "Golden, CO", "Arvada, CO", "Littleton, CO", "Wheat Ridge, CO", "Jefferson County, CO"],
+  "areaServed": ["Golden, CO", "Evergreen, CO", "Lakewood, CO", "Denver, CO", "Thornton, CO", "Arvada, CO", "Littleton, CO"],
   "sameAs": ["https://www.instagram.com/awards_usa_llc/", "https://www.facebook.com/profile.php?id=61585369167800"]
 }
 </script>
@@ -213,7 +213,76 @@ footer a{opacity:.9}
 }
 :root[data-theme="dark"] .mbar .ghost{color:var(--ink)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .mbar .ghost{color:var(--ink)}}
+.faq{background:var(--surface);border-block:1px solid var(--line)}
+.faq .list{margin-top:22px;display:grid;gap:10px;max-width:820px}
+.faq details{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px 18px}
+.faq summary{cursor:pointer;font-weight:600}
+.faq details p{margin-top:10px;color:var(--muted)}
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "How fast can Awards USA make my order?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Most orders are done in under a week. If you have a hard date, like a banquet or a ceremony, tell us when you ask for a quote."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do you make name badges with our logo?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Our name badges are magnetic-backed with a beveled edge, come in many color combinations, and can carry your logo. You can upload your logo with the quote form."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Where is Awards USA located?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "We are based in Lakewood, Colorado, and serve Golden, Evergreen, Lakewood, Denver, Thornton, Arvada and Littleton. Orders can be picked up or shipped anywhere in the U.S."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What kinds of awards do you make?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Plaques, trophies, medals, crystal and glass awards, name badges, and custom laser engraving on gifts, glassware, knives and challenge coins."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Who do you work with?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Schools and athletic programs, recreation districts, nonprofits, clubs, and businesses of every size."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I get a price?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Send the quote form on awardsusa.org or call or text 303-523-8517. Quotes are free, and you approve the price and a proof before anything is engraved."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How long has Awards USA been in business?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Awards USA was established in 1983 and is now veteran-owned."
+   }
+  }
+ ]
+}
+</script>
 </head>
 <body>
 
@@ -294,6 +363,23 @@ footer a{opacity:.9}
       <div class="serve">
         <h3>Who we work with</h3>
         <ul><li>Schools and athletic teams</li><li>Businesses, offices and hotels</li><li>Churches, clubs and nonprofits</li><li>Hospitals and clinics</li><li>Military units and veterans' groups</li><li>Police, fire and public agencies</li></ul>
+        <h3 style="margin-top:22px">Where we work</h3>
+        <p>Golden, Evergreen, Lakewood, Denver, Thornton, Arvada and Littleton, Colorado. We ship anywhere in the U.S.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="wrap">
+      <div class="head"><div><div class="eyebrow">Questions</div><h2>Frequently asked questions</h2></div></div>
+      <div class="list">
+        <details><summary>How fast can Awards USA make my order?</summary><p>Most orders are done in under a week. If you have a hard date, like a banquet or a ceremony, tell us when you ask for a quote.</p></details>
+        <details><summary>Do you make name badges with our logo?</summary><p>Yes. Our name badges are magnetic-backed with a beveled edge, come in many color combinations, and can carry your logo. You can upload your logo with the quote form.</p></details>
+        <details><summary>Where is Awards USA located?</summary><p>We are based in Lakewood, Colorado, and serve Golden, Evergreen, Lakewood, Denver, Thornton, Arvada and Littleton. Orders can be picked up or shipped anywhere in the U.S.</p></details>
+        <details><summary>What kinds of awards do you make?</summary><p>Plaques, trophies, medals, crystal and glass awards, name badges, and custom laser engraving on gifts, glassware, knives and challenge coins.</p></details>
+        <details><summary>Who do you work with?</summary><p>Schools and athletic programs, recreation districts, nonprofits, clubs, and businesses of every size.</p></details>
+        <details><summary>How do I get a price?</summary><p>Send the quote form on awardsusa.org or call or text 303-523-8517. Quotes are free, and you approve the price and a proof before anything is engraved.</p></details>
+        <details><summary>How long has Awards USA been in business?</summary><p>Awards USA was established in 1983 and is now veteran-owned.</p></details>
       </div>
     </div>
   </section>
